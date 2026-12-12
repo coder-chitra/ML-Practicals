@@ -1,0 +1,9 @@
+Age,Gender,Annual_Income,Spending_Score,Membership_Type,Purchase
+22,Female,25000,80,Basic,Yes
+35,Male,55000,45,Premium,No
+28,Female,40000,75,Gold,Yes
+45,Male,80000,30,Premium,No
+30,Female,60000,85,Gold,Yes
+50,Male,90000,25,Basic,No
+24,Male,30000,70,Basic,Yes
+42,Female,75000,40,Premium,No
